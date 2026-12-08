@@ -1,6 +1,6 @@
 # roadrunner
 
-GTK+ theme based on "Desert" by Paulxfce and "Greybird"
+GTK+ theme based on "Desert" by Paulxfce and "Greybird".
 
 ![screenshot](roadrunner.png)
 
@@ -25,7 +25,7 @@ xfconf-query -c xfwm4 -p /general/theme -s roadrunner
 ```
 
 Dark variant: enable "prefer dark" in your desktop settings, GTK picks up
-`gtk-dark.css` automatically
+`gtk-dark.css` automatically.
 
 ## Notes
 
